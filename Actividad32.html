@@ -1,0 +1,15 @@
+<script>
+const carrito={ productos: [
+    {Nombre:"televisor", precio:40000},
+    {Nombre:"celular", precio:500000},
+    {Nombre:"juguete", precio:15000},
+    {Nombre:"postre", precio:20000},
+    {Nombre:"peluche", precio:6000}]
+}
+let sumatoria = 0
+for (const producto of carrito.productos) {
+    sumatoria = sumatoria + producto.precio
+}
+
+console.log("El total de precios es: "+sumatoria)
+</script>

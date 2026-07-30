@@ -1,0 +1,21 @@
+<script>
+function formulario(name,correo){
+    if (!name||name ==="")
+    {
+        throw new Error("Porfavor insertar nombre");
+    }
+    if (!correo||correo ==="")
+    {
+        throw new Error("Porfavor insertar correo");
+    }
+    return name + " " +correo;
+}
+try {
+    console.log (formulario("manuel","manuel@gmail.com"));
+    console.log (formulario("","manuel@gmail.com"));
+    console.log (formulario("esteban",""))
+} catch (e) {
+    console.log(e.message);
+}
+
+</script>

@@ -1,0 +1,12 @@
+<script>function Registraredad(a) {
+  if (a < 0) {
+    throw new Error("la edad no es valida");
+  }
+  return a;
+}
+try {
+  Registraredad(-10);
+} catch (e) {
+  console.log(e.message);
+}
+</script>

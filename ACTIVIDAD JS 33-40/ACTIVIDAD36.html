@@ -1,0 +1,20 @@
+<script>
+function cuentabancaria(cuentainicial) {
+  let cuenta= cuentainicial;
+  return {
+    depositar:function(cantidad){cuenta=cuenta + cantidad;
+    console.log (`saldo se deposito $${cantidad}, saldo: $${cuenta}`);},
+  
+  retirar (cantidad){
+  if (cantidad<=cuenta){cuenta-=cantidad;
+    console.log (`saldo se retiro $${cantidad}, saldo: $${cuenta}`);}
+    else {console.log ("saldo insuficiente");}}
+  };
+}
+
+const micuenta = cuentabancaria(0)
+micuenta.depositar(1000)
+micuenta.retirar(200)
+micuenta.retirar(10000)
+console.log (micuenta)
+</script>
